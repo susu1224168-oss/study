@@ -10,3 +10,10 @@
 
 Git helps me track changes
 and manage different versions.
+## Learning About Branches
+
+A branch allows me to work
+on new ideas without directly
+changing the main branch.
+
+I am practicing Git branches!
