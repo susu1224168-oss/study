@@ -1,0 +1,12 @@
+# Understanding Git
+
+## Three Important Areas
+
+1. Working Directory
+2. Staging Area
+3. Local Repository
+
+## My Understanding
+
+Git helps me track changes
+and manage different versions.
